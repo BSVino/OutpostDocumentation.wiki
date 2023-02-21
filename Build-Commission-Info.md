@@ -17,11 +17,11 @@ As part of the agreement, after the art has been included in the game, you’ll 
 # Art Guidelines
 There are a bunch of guidelines below about what kind of art will work well, but if you have other creative ideas then let’s talk about it! I have final say over what gets made, but anything NOT including any of the below will likely be approved.
 * Promoting glorifying or encouraging
- * violence
- * self harm
- * hate, prejudice, intolerance
- * Harassment
- * Symbols or icons representing the above
+* * violence
+* * self harm
+* * hate, prejudice, intolerance
+* * Harassment
+* * Symbols or icons representing the above
 * Content featuring or promoting child sexual abuse, exploitation, or trafficking
 * Sharing of private information
 * Advertising of any kind of outside product or service
