@@ -54,12 +54,6 @@ Once the art is complete and in a publicly released version of the game, you pos
 
 If either of us for some reason decides to stop or cancel the commission at any time I’ll pay out for your time spent so far and we’ll go our separate ways. Whether and how you are included in the game’s credits in this case is up to you. I hope this doesn’t happen, but I include this sentence here just so we both know how that’ll work.
 
-# New block types I’m considering
-This stair block can allow players to walk up the stairs without having to jump. Each section of stair would have to have a little riser unless I can think of a way to get rid of that.
-
-![image](https://user-images.githubusercontent.com/815310/220443137-20f3a54e-e3f8-46f1-abd1-aebb395f3355.png)
-
-
 # Cheats to help you build faster
 
 1. Start the game in dev mode with cheats on by using these advanced launch options
