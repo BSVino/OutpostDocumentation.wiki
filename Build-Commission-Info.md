@@ -65,18 +65,22 @@ This stair block can allow players to walk up the stairs without having to jump.
 1. Start the game in dev mode with cheats on by using these advanced launch options
 ![image](https://user-images.githubusercontent.com/815310/220443392-545f511e-aa36-4a01-8421-aac9f9e7b64f.png)
 
-
 2. When you start the game there will be all this stuff covering your screen. Press ~ to make it go away. Then continue your game like normal. (The key to the left of 1 and below Escape)
+![image](https://user-images.githubusercontent.com/815310/220443837-2fbbeec2-0753-4ea6-ae16-a9d58dee6fad.png)
 
 3. When you're in the game press ~ to bring up the console.  Click the "Select local player" button.
+![image](https://user-images.githubusercontent.com/815310/220443909-22cbd357-e878-4408-901b-9efed6adf51c.png)
 
 4. Click the Entity tab, expand "Outpost::PlayerComponent" and then click "Select" next to "Egg 0"
-
+![image](https://user-images.githubusercontent.com/815310/220443958-a976dd38-1b9d-43a3-8f3e-82ae3beb8495.png)
 
 5. Now expand "Outpost::InventoryComponent" and it will show you everything in your inventory. You can type a new number or press the plus button to give yourself as much flux/brush/petrite as you like.
+![image](https://user-images.githubusercontent.com/815310/220444001-3296ab8a-377b-4afa-971c-c980a0e38bd4.png)
 
 6. You can control the day/night cycle with this slider
+![image](https://user-images.githubusercontent.com/815310/220444048-a21d6bf2-04f7-404f-ac69-047b23391c05.png)
 
-You can change movement speed and whether or not you fall if you go to high with these options. -1 means “no override” and it is an exponential scale, meaning 3 is 10 times faster than 2, 4 is 10 times faster than 3, and so on. 
+7. You can change movement speed and whether or not you fall if you go to high with these options. -1 means “no override” and it is an exponential scale, meaning 3 is 10 times faster than 2, 4 is 10 times faster than 3, and so on. 
+![image](https://user-images.githubusercontent.com/815310/220444092-8a173468-9383-4480-a4cd-8d419e96ba14.png)
 
 
