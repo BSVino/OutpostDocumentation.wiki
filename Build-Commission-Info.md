@@ -80,7 +80,7 @@ This stair block can allow players to walk up the stairs without having to jump.
 6. You can control the day/night cycle with this slider
 ![image](https://user-images.githubusercontent.com/815310/220444048-a21d6bf2-04f7-404f-ac69-047b23391c05.png)
 
-7. You can change movement speed and whether or not you fall if you go to high with these options. -1 means “no override” and it is an exponential scale, meaning 3 is 10 times faster than 2, 4 is 10 times faster than 3, and so on. 
+7. You can change movement speed and whether or not you fall if you go too high with these options. -1 means “no override” and it is an exponential scale, meaning 3 is 10 times faster than 2, 4 is 10 times faster than 3, and so on. 
 ![image](https://user-images.githubusercontent.com/815310/220444092-8a173468-9383-4480-a4cd-8d419e96ba14.png)
 
 
