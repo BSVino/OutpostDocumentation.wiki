@@ -1,10 +1,11 @@
 # About Outpost
 Watch this video: https://youtu.be/Lg4rUOlCdGM
 
-Please don’t play the game until we have officially started the project! Your first experience with the game is part of the job. Keep reading!
+_Please don’t play the game until we have officially started the project! Your first experience with the game is part of the job. Keep reading!_
 
 We want players to build their own art pieces and share them with others. This sharing aspect will be a core part of the game loop. There will also be some game-generated art that will appear in the world by default as the player explores. That’s where you come in.
-Where you come in
+
+# Where you come in
 You’ll be building a piece of art that will be included in the game by default. During this process, you’ll work with me to improve the game. The improvements will be aimed at making it easier to create art and enabling creation of new types of art.
 
 Part of the purpose of this exercise is to identify ways to improve the game for players who like to build art. As such, you’ll be building your art entirely with tools that are available to players. Using external tools to expedite your build is not allowed.
@@ -12,23 +13,25 @@ Part of the purpose of this exercise is to identify ways to improve the game for
 We will meet periodically over Discord and you’ll stream part of your build to me. Watching players/artists use Outpost is very helpful to me to figure out how I can improve the game. We will also exchange information about what you’re building and I’ll deliver you new game features as I develop them.
 
 As part of the agreement, after the art has been included in the game, you’ll make posts on any social media networks that you are on about it and Outpost, with screenshots and links to the Outpost Steam store page.
-Art Guidelines
+
+# Art Guidelines
 There are a bunch of guidelines below about what kind of art will work well, but if you have other creative ideas then let’s talk about it! I have final say over what gets made, but anything NOT including any of the below will likely be approved.
-Promoting glorifying or encouraging
-violence
-self harm
-hate, prejudice, intolerance
-Harassment
-Symbols or icons representing the above
-Content featuring or promoting child sexual abuse, exploitation, or trafficking
-Sharing of private information
-Advertising of any kind of outside product or service
-Art created using any external tools (eg no photoshop)
-Sexual content, nudity
-Including intellectual property not belonging to the creator (eg no Pokemon)
-Includes words or letters (because that doesn’t localize)
-Overtly violent or gory, not ‘family-friendly’
-Extra info about how your art will be presented
+* Promoting glorifying or encouraging
+** violence
+** self harm
+** hate, prejudice, intolerance
+** Harassment
+** Symbols or icons representing the above
+* Content featuring or promoting child sexual abuse, exploitation, or trafficking
+* Sharing of private information
+* Advertising of any kind of outside product or service
+* Art created using any external tools (eg no photoshop)
+* Sexual content, nudity
+* Including intellectual property not belonging to the creator (eg no Pokemon)
+* Includes words or letters (because that doesn’t localize)
+* Overtly violent or gory, not ‘family-friendly’
+
+# Extra info about how your art will be presented
 Outpost is a game about building art that you can share with others. Eventually, exploring and finding other people’s art will give both the enjoyer and the creator a boon, encouraging players to seek out and appreciate other people’s art as part of their exploration adventure. So, large setpiece sorts of art that are visible from a distance and can be explored or viewed from many angles are the most appropriate.
 
 Outpost is a planet exploration game, and the terrain is randomly generated and can’t be changed by players. You can add on top of the terrain but you mostly can’t modify it. However, the algorithm that finds a space for your art will be able to within reason find a space that fits a small number of constraints. For example, you can ask your art to be built on an area that is reasonably flat, but it won’t be able to find an area that is perfectly flat. While flat terrain is OK, art that takes advantage of more interesting terrain like cliffs would be welcome as well.
@@ -37,9 +40,11 @@ Players will also be able to modify your art in the game. They’ll be able to a
 
 The best real-world comparison for this type of art is the art at Burning Man. They’re mostly made of wood, which we shouldn’t restrict ourselves to, and they’re on flat ground, which we won’t be guaranteed, but they generally are large and visible from a distance, and explorable structures that you can go inside. Here are a few examples.
 
+![image](https://user-images.githubusercontent.com/815310/220443225-2dec4cc6-59ce-456f-837d-17c4292f1261.png)
+![image](https://user-images.githubusercontent.com/815310/220443290-abfe1e97-19e2-432a-a2c1-ba3ea809f319.png)
+![image](https://user-images.githubusercontent.com/815310/220443333-442d4931-975a-4754-8752-6a74d674fdb9.png)
 
-
-The process
+# The process
 We do an initial playtest where you play the game while I watch on Discord stream. You learn about the game.
 Decide what kind of art you’ll want to build. You’re welcome to discuss it with me.
 Send me a proposal, a very short (1 paragraph) document with a few sketches, including an approximate budget.
@@ -49,21 +54,16 @@ Once the art is complete and in a publicly released version of the game, you pos
 
 If either of us for some reason decides to stop or cancel the commission at any time I’ll pay out for your time spent so far and we’ll go our separate ways. Whether and how you are included in the game’s credits in this case is up to you. I hope this doesn’t happen, but I include this sentence here just so we both know how that’ll work.
 
-New block types I’m considering
-
-Your feedback and input on how much you need these will help me decide what to build.
-
-In order to be able to build flat walls we need these cut-off block types. You can combine them together to make walls at 90 or 60 degree angles.
-
-
-
+# New block types I’m considering
 This stair block can allow players to walk up the stairs without having to jump. Each section of stair would have to have a little riser unless I can think of a way to get rid of that.
 
+![image](https://user-images.githubusercontent.com/815310/220443137-20f3a54e-e3f8-46f1-abd1-aebb395f3355.png)
 
 
-Cheats to help you build faster
+# Cheats to help you build faster
 
 1. Start the game in dev mode with cheats on by using these advanced launch options
+![image](https://user-images.githubusercontent.com/815310/220443392-545f511e-aa36-4a01-8421-aac9f9e7b64f.png)
 
 
 2. When you start the game there will be all this stuff covering your screen. Press ~ to make it go away. Then continue your game like normal. (The key to the left of 1 and below Escape)
