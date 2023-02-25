@@ -1,5 +1,7 @@
 The Build Editor lets you save your build to the hard drive separate from a save game and edit your build from ingame. Your build file can then be sent to others and loaded into any game.
 
+[Video (and probably less up to date) version of this tutorial](https://youtu.be/YA02J1B-Txc)
+
 ## Loading the game with the build editor
 
 Make sure you are running the game in developer mode. Right click on Outpost in your Steam library and go to properties:
