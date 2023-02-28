@@ -62,7 +62,13 @@ This button will appear. Go to where you want your build to appear. Pressing it 
 
 ## Getting your build files
 
-In the Steam library, right click and choose Properties, go to the Local Files tab, and then press this button:
+At the bottom of the list of builds in the build editor there are three buttons.
+![image](https://user-images.githubusercontent.com/815310/221946209-76aaa2a2-cac9-44fc-81e6-d3c830d9c91a.png)
+
+* "Open Steam builds directory" - Opens [Your Steam games path]\Outpost\builds. This directory contains all default builds that are delivered with the game.
+* "Open your builds directory" - Opens %localappdata%\outpost\install\builds. This directory contains any custom builds that you save.
+
+You can also visit your Outpost folder in Steam via the Steam UI. In the Steam library, right click and choose Properties, go to the Local Files tab, and then press this button:
 
 ![image](https://user-images.githubusercontent.com/815310/221339618-117590bf-e91c-4346-ba4d-6e505b813e3f.png)
 
