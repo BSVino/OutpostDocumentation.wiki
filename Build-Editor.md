@@ -67,6 +67,7 @@ At the bottom of the list of builds in the build editor there are three buttons.
 
 * "Open Steam builds directory" - Opens [Your Steam games path]\Outpost\builds. This directory contains all default builds that are delivered with the game.
 * "Open your builds directory" - Opens %localappdata%\outpost\install\builds. This directory contains any custom builds that you save.
+* "Open content builds directory" - Only for Outpost developers.
 
 You can also visit your Outpost folder in Steam via the Steam UI. In the Steam library, right click and choose Properties, go to the Local Files tab, and then press this button:
 
