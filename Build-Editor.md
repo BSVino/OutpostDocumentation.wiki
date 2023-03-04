@@ -16,7 +16,10 @@ Now when you load Outpost the console will appear on load. Press ~ to make it go
 
 ## Starting a new build
 
-You can open the Build Editor by pressing ~ to open the console and then choosing Tools -> Build Editor from the console menu.
+First, open the console. It will be this key on your keyboard:
+![image](https://user-images.githubusercontent.com/815310/222927818-139e1492-0b17-4fe2-b822-ca3eefd0a3ac.png)
+
+You can open the Build Editor by choosing Tools -> Build Editor from the console menu.
 
 ![image](https://user-images.githubusercontent.com/815310/221330626-7f24ad77-e70d-4204-b114-b81055b5945b.png)
 
