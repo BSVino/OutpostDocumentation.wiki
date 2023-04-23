@@ -61,7 +61,13 @@ Load your build and make sure that it is not linked to any outpost.
 
 This button will appear. Go to where you want your build to appear. Pressing it will drop your build in front of you.
 
-![image](https://user-images.githubusercontent.com/815310/221331116-21c94fb8-6ff0-4894-9b41-6e25e7aa9248.png)
+![image](https://user-images.githubusercontent.com/815310/233813108-c6163d98-21dc-437a-bddb-83fc6c2cb712.png)
+
+"Calculate rotation from terrain" will use hints from any terrain markers in your build to rotation your build to match the gradient of the terrain. If your terrain has no markers or if the markers are flat then your build will spawn with an arbitrary rotation. If this checkbox is off then your build will spawn using your player character's rotation.
+
+"Calculate offset from terrain" will spawn your build using a vertical offset that is calculated using the data from the build's terrain markers. If there is no way to spawn the build such that all terrain markers are satisfied given the current terrain then the build will not be spawned and a message will be printed to the log. If you turn this checkbox off then you can manually specify an offset (in meters) to use to spawn the build. The default is 0.3. Spawning with this checkbox off will never fail.
+
+You can use these features to simulate how Outpost may spawn your build in different terrain situations.
 
 ## Getting your build files
 
@@ -77,3 +83,52 @@ You can also visit your Outpost folder in Steam via the Steam UI. In the Steam l
 ![image](https://user-images.githubusercontent.com/815310/221339618-117590bf-e91c-4346-ba4d-6e505b813e3f.png)
 
 Your builds will be in the directory builds/[your name]
+
+## Terrain Markers
+
+Builds that have been integrated into Outpost will spawn randomly around the planets. They could spawn in any location and on any type of terrain, flat or steep or bumpy or smooth. _Terrain markers_ are a way to mark your build up with tags that tell Outpost what type of terrain it will be possible to spawn your build on and how to position your build when it spawns.
+
+To create a terrain marker, first make sure you have a build and an outpost linked as per the above instructions. When you do, a toolbar should appear called the "Build Editor Toolbar". On this toolbar will be a section for manipulating terrain markers.
+
+![image](https://user-images.githubusercontent.com/815310/233812919-448d22ad-7941-4647-96f2-84e1f2e8a061.png)
+
+Click "Create Terrain Marker". You are now in terrain marker creation mode. Click a block in your build to add a terrain marker to it. Your new terrain marker should look like this:
+
+![image](https://user-images.githubusercontent.com/815310/233812952-8e1cfc44-46df-4cd1-b78a-4ce6bd0ebc67.png)
+
+A terrain marker is two points connected by a line, each point denoted by a crosshatch. The top point indicates that the build should never spawn such that the terrain passes above the top point. The bottom point indicates that the build should never spawn such that the terrain passes below the bottom point. In other words, the build will be positioned such that the terrain will always pass between the top and bottom cross hatches.
+
+When a terrain marker is selected, this panel will appear that allows you to edit the terrain marker by hand:
+
+![image](https://user-images.githubusercontent.com/815310/233813014-e16c3718-c45f-4434-9bd0-40036b6206bd.png)
+
+X Y and Z let you modify the position of the top point of the terrain marker. "Buffer" specifies the distance between the top point and the bottom point. In other words, the bottom point will rest at "Buffer" blocks below the top point. The "buffer" parameter should never be less than 1 or your build will never spawn.
+
+You can also use this panel to delete a terrain marker.
+
+It is recommended that you have at least three terrain markers in your build, spaced out as evenly as possible. Remember to give terrain markers as much buffer as is feasible, to make sure your build can spawn in as many places as possible.
+
+
+## Block Extenders
+
+Builds can spawn on any kind of terrain, even possibly uneven terrain, but some builds still want to ensure that the builds touch the ground on all sides. _Block extenders_ are a way to mark your build up with tags that tell Outpost to extend a certain block down below the ground to make sure that your build always touches the ground.
+
+To create a block extender, first make sure you have a build and an outpost linked as per the above instructions. When you do, a toolbar should appear called the "Build Editor Toolbar". On this toolbar will be a section for manipulating block extenders.
+
+![image](https://user-images.githubusercontent.com/815310/233813349-541bfde6-662b-49fe-b618-22fe7fbd3c9e.png)
+
+Click "Create Block Extender". You are now in block extender creation mode. Click a block in your build to add a block extender to it. Your new block extender should look like this:
+
+![image](https://user-images.githubusercontent.com/815310/233813381-572b0802-63ce-43a0-b3e1-2982396c0e94.png)
+
+The block above is currently embedded in the terrain. In this case, or in the case that the block is spawned below the terrain, nothing will happen. However, whenever this block is spawned above the terrain the block specified will be repeated all the way to the ground, like the following image, in which the build was spawned on a steep incline but the block extenders ensured that the build's blocks extend all the way to the ground:
+
+![image](https://user-images.githubusercontent.com/815310/233813516-255c37dd-eaba-43e9-99d3-e0fc2f208c01.png)
+
+When a block extender is selected, this panel will appear that allows you to edit the block extender by hand:
+
+![image](https://user-images.githubusercontent.com/815310/233813537-4c299341-6c30-4f24-a110-6923da1e48fa.png)
+
+X Y and Z let you modify the position of the block to be extended. You may move X Y and Z around but note that if the block extender is on an empty block then it will do nothing.
+
+You can also use this panel to delete a block extender.
